@@ -1,5 +1,17 @@
-Acá vas a poder encontrar diversas herramientas para poder trabajar con las bases usuarias que la Encuesta Permanente de Hogares - INDEC produce todos los trimestres, cada año.
+# EPH
 
-Si te llevás mejor con el paquete estadístico SPSS, [acá](https://github.com/pablinte/eph/tree/master/spss) vas a poder encontrar algunas sintaxis para empezar a procesar los datos sin perder tiempo estructurando las variables.
+## Herramientas varias destinadas a facilitar el procesamiento de los datos de la Encuesta Permanente de Hogares que el [INDEC](https://www.indec.gob.ar/) produce todos los trimestres, cada año.
 
-Si te llevás mejor con R (no lo hacés, animate!), [acá](https://github.com/pablinte/eph/tree/master/R) vas a poder encontrar algunas funciones para obtener la base de datos desde la página oficial, con opción de bajarla con o sin etiquetas, según lo necesites. También vas a poder conseguir el script para etiquetar si ya tenés una base de datos en la que venís trabajando.
+
+
+
+
+
+--> Scripts de [**R**](https://github.com/pablinte/eph/tree/master/R).
+
+Vas a poder encontrar algunas funciones como descargar la base de datos desde la página oficial, con o sin etiquetas, según lo que necesites.
+
+--> Sintaxis de [**SPSS**](https://github.com/pablinte/eph/tree/master/spss)
+Vas a poder encontrar algunas sintaxis para empezar a procesar los datos sin perder tiempo estructurando las variables.
+
+
