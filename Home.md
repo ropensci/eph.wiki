@@ -1,5 +1,3 @@
-Welcome to the eph wiki!
-
 Acá vas a poder encontrar diversas herramientas para poder trabajar con las bases usuarias que la Encuesta Permanente de Hogares - INDEC produce todos los trimestres, cada año.
 
 Si te llevás mejor con el paquete estadístico SPSS, [acá](https://github.com/pablinte/eph/tree/master/spss) vas a poder encontrar algunas sintaxis para empezar a procesar los datos sin perder tiempo estructurando las variables.
